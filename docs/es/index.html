@@ -1,164 +1,152 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>MoveGrow: un diario privado del movimiento de tu bebé</title>
-  <meta name="description" content="Graba a tu bebé y MoveGrow sigue sus brazos, piernas y cabeza en tu iPhone, y te muestra cómo cambia su movimiento con las semanas. Sin cuenta, sin subir nada, de código abierto.">
-  <link rel="canonical" href="https://seesaw-earth.github.io/MoveGrow/es/">
-  <link rel="alternate" hreflang="en" href="https://seesaw-earth.github.io/MoveGrow/">
-  <link rel="alternate" hreflang="zh-Hans" href="https://seesaw-earth.github.io/MoveGrow/zh/">
-  <link rel="alternate" hreflang="es" href="https://seesaw-earth.github.io/MoveGrow/es/">
-  <link rel="alternate" hreflang="x-default" href="https://seesaw-earth.github.io/MoveGrow/">
-  <meta name="theme-color" content="#F6F8F2" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#111A10" media="(prefers-color-scheme: dark)">
-  <meta name="color-scheme" content="light dark">
-  <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon-32.png">
-  <link rel="apple-touch-icon" href="../assets/icon-180.png">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="MoveGrow">
-  <meta property="og:title" content="MoveGrow: un diario privado del movimiento de tu bebé">
-  <meta property="og:description" content="Graba a tu bebé y MoveGrow sigue sus brazos, piernas y cabeza en tu iPhone, y te muestra cómo cambia su movimiento con las semanas. Sin cuenta, sin subir nada, de código abierto.">
-  <meta property="og:url" content="https://seesaw-earth.github.io/MoveGrow/es/">
-  <meta property="og:image" content="https://seesaw-earth.github.io/MoveGrow/assets/og-es.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="El icono de la app MoveGrow junto al esqueleto del movimiento de un bebé y los gráficos de velocidad de brazos y piernas.">
-  <meta property="og:locale" content="es_ES">
-  <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:locale:alternate" content="zh_CN">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="../assets/site.css?v=20261103">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoveGrow: un diario de movimiento privado para tu bebé</title>
+<meta name="description" content="Graba a tu bebé jugando y mira cómo se mueven sus brazos, piernas y cabeza, y cómo cambia con las semanas. En tu iPhone, sin cuenta y sin subir nada. Gratis y de código abierto.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F1F4EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1512" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://seesaw-earth.github.io/MoveGrow/es/">
+<link rel="alternate" hreflang="en" href="https://seesaw-earth.github.io/MoveGrow/">
+<link rel="alternate" hreflang="zh-Hans" href="https://seesaw-earth.github.io/MoveGrow/zh/">
+<link rel="alternate" hreflang="es" href="https://seesaw-earth.github.io/MoveGrow/es/">
+<link rel="alternate" hreflang="x-default" href="https://seesaw-earth.github.io/MoveGrow/">
+<link rel="preload" href="../assets/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/instrument-sans-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/figure.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
-<div class="lang-hint" id="lang-hint" hidden><div class="wrap"><span data-offer="en" lang="en" hidden>This page is also in English. <a href="../" hreflang="en">Read in English</a><button type="button">Dismiss</button></span><span data-offer="zh" lang="zh-Hans" hidden>这个页面有中文版。 <a href="../zh/" hreflang="zh-Hans">查看中文版</a><button type="button">关闭</button></span></div></div>
 <header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="./"><img src="../assets/icon-180.png" alt="" width="36" height="36">MoveGrow</a>
-    <nav class="site-nav" aria-label="MoveGrow">
-      <a class="section-link" href="#how">Cómo funciona</a>
-      <a class="section-link" href="privacy.html">Privacidad</a>
-      <a class="section-link" href="support.html">Soporte</a>
-      <a class="section-link" href="https://github.com/seesaw-earth/MoveGrow">Código fuente</a>
-      <span class="langs" role="group" aria-label="Idioma"><a href="../" hreflang="en" lang="en">English</a><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="../es/" hreflang="es" lang="es" aria-current="true">Español</a></span>
-    </nav>
-  </div>
+<div class="page">
+<a class="brand" href="./"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#16211C"/>
+<g fill="none" stroke="#BFE0AE" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="17" cy="8.4" r="3"/><path d="M17 11.4v9.2M12.2 13.6h9.6M12.2 13.6l-3 1.8-.6-4.2M21.8 13.6l3 1.8.6-4.2M14.6 20.6h4.8M14.6 20.6l-1.9 4.3 1.1 3.9M19.4 20.6l1.9 4.3-1.1 3.9"/></g>
+<circle cx="25.2" cy="11.1" r="1.6" fill="#2A78D6"/><circle cx="8.8" cy="11.1" r="1.6" fill="#EB6834"/>
+<circle cx="20.2" cy="28.9" r="1.6" fill="#1BAF7A"/><circle cx="13.8" cy="28.9" r="1.6" fill="#EDA100"/></svg><span>MoveGrow</span></a>
+<nav class="site-nav" aria-label="Principal"><a href="./#how">Cómo funciona</a><a href="privacy.html">Privacidad</a><a href="support.html">Soporte</a><a href="https://github.com/seesaw-earth/MoveGrow">Código fuente</a></nav>
+<nav class="lang" aria-label="Idioma"><a href="../" hreflang="en" lang="en">English</a><a href="../zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a><a href="../es/" hreflang="es" lang="es" aria-current="true">Español</a></nav>
+</div>
 </header>
 <main id="main">
-  <section class="hero">
-    <div class="wrap">
-      <div class="hero-copy">
-        <h1>Mira cómo se mueve.<br>Mira cómo crece.</h1>
-        <p class="lead">MoveGrow es un diario privado del movimiento de tu bebé, en tu iPhone. Graba uno o dos minutos y la app sigue sus brazos, piernas y cabeza en el propio teléfono, y luego te muestra cómo cambia su movimiento con las semanas.</p>
-        <div class="actions">
-          <!-- When MoveGrow is on the App Store, put the Download on the App Store badge first here. -->
-          <a class="button primary" href="#how">Cómo funciona</a>
-          <a class="button" href="https://github.com/seesaw-earth/MoveGrow">Ver el código fuente</a>
-        </div>
-        <p class="small">Para iPhone con iOS 17 o posterior. Gratis y de código abierto, sin cuenta. En English, 简体中文 y Español.</p>
-      </div>
-      <figure class="specimen">
-        <div class="panel">
-          <div class="readout" aria-hidden="true"><span class="time" id="hero-time">0:10</span><span class="pills"><span class="pill" data-limb="L_arm">Brazo izq.</span><span class="pill" data-limb="R_arm">Brazo der.</span><span class="pill" data-limb="L_leg">Pierna izq.</span><span class="pill" data-limb="R_leg">Pierna der.</span></span></div>
-          <canvas id="hero-canvas" role="img" aria-label="Animación: el esqueleto de un bebé simulado que patalea, con la velocidad de los brazos y las piernas dibujada debajo." data-arms="Brazos" data-legs="Piernas"></canvas>
-        </div>
-        <figcaption>No es un bebé real: una secuencia simulada de pataleo de los datos de prueba de MoveGrow, dibujada como la dibuja la app. Debajo, la velocidad de cada brazo y cada pierna; las líneas continuas son el lado izquierdo y las discontinuas, el derecho.</figcaption>
-      </figure>
-    </div>
-  </section>
+<div class="page">
+<section class="plate hero" aria-labelledby="hero-title">
+<div class="hero-grid">
+<div class="hero-copy">
+<h1 id="hero-title"><span>Míralos moverse.</span> <span>Míralos crecer.</span></h1>
+<p class="lead">MoveGrow es un diario de movimiento privado para tu bebé. Graba uno o dos minutos de juego y tu iPhone sigue los brazos, las piernas y la cabeza; después te muestra cómo se mueven y cómo cambia eso con las semanas.</p>
+<div class="actions"><a class="button button-primary" href="#how">Ver cómo funciona</a><a class="button button-quiet" href="https://github.com/seesaw-earth/MoveGrow">Ver el código fuente</a></div>
+<ul class="facts-row" aria-label="De un vistazo"><li>iPhone con iOS 17 o posterior</li><li>Gratis, sin anuncios</li><li>Sin cuenta</li><li><span lang="en">English</span>, <span lang="zh-Hans">简体中文</span>, Español</li></ul>
+</div>
+<figure class="stage">
+<canvas data-figure role="img" aria-label="Un bebé dibujado, tumbado boca arriba, que patalea y mueve los brazos. Las trayectorias de sus manos y pies se trazan en color."></canvas>
+<figcaption><ul class="legend"><li><span class="swatch sw-la"></span>Brazo izquierdo</li><li><span class="swatch dotted sw-ra"></span>Brazo derecho</li><li><span class="swatch sw-ll"></span>Pierna izquierda</li><li><span class="swatch dotted sw-rl"></span>Pierna derecha</li><li class="note">Una figura dibujada, no un bebé real.</li></ul></figcaption>
+</figure>
+</div>
+</section>
+</div>
 
-  <section id="how" class="how">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>De un video a una imagen del movimiento</h2>
-        <p class="lead">Tres pasos, todos en tu teléfono.</p>
-      </div>
-      <ol class="steps">
-        <li><h3>Graba o elige un video</h3><p>Acuesta a tu bebé boca arriba y grábalo desde arriba durante uno o dos minutos. O elige hasta 10 videos de Fotos, con un máximo de 20 minutos en total.</p></li>
-        <li><h3>Se analiza en tu iPhone</h3><p>Un modelo de postura encuentra los puntos clave del cuerpo en cada fotograma, a la frecuencia de imagen del propio video. No se sube nada, y puedes seguir usando la app mientras analiza.</p></li>
-        <li><h3>Míralo y mira cómo cambia</h3><p>Vuelve a verlo con el esqueleto, sigue cada extremidad en una sola cronología y observa la actividad, la velocidad y el equilibrio a lo largo de días y semanas.</p></li>
-      </ol>
-    </div>
-  </section>
+<section class="section page" id="how" aria-labelledby="how-title">
+<div class="section-head"><h2 id="how-title">De un video a una imagen del movimiento</h2></div>
+<ol class="steps">
+<li><h3>Graba o elige un video</h3><p>Graba de uno a tres minutos con tu bebé boca arriba, o elige hasta 10 videos de Fotos, hasta 20 minutos en total.</p></li>
+<li><h3>Tu iPhone hace el seguimiento</h3><p>Un modelo de postura sigue en el teléfono los brazos, las piernas y la cabeza, fotograma a fotograma. No se sube nada y puedes seguir usando la app mientras trabaja.</p></li>
+<li><h3>Míralo después</h3><p>Vuelve a ver el video con un esqueleto dibujado encima, lee las gráficas y sigue los cambios a lo largo de días y semanas.</p></li>
+</ol>
+</section>
 
-  <section class="tint">
-    <div class="wrap">
-      <div class="section-head"><h2>Lo que MoveGrow te muestra</h2></div>
-      <div class="features">
-        <div><h3>El esqueleto sobre tu propio video</h3><p>Los brazos, las piernas y la cabeza se dibujan sobre el video mientras se reproduce, para que veas exactamente qué se midió.</p></div>
-        <div><h3>Una sola cronología para todo el movimiento</h3><p>La velocidad de brazos y piernas, los ángulos de codos y rodillas, el equilibrio entre izquierda y derecha y la dirección de la cabeza comparten un mismo eje de tiempo. Toca cualquier punto para ir a ese momento del video.</p></div>
-        <div><h3>El crecimiento, día a día y semana a semana</h3><p>Actividad, velocidad, equilibrio, rango articular y giro de la cabeza, por fecha o por la edad de tu bebé, con la edad corregida por prematuridad si añades la fecha prevista de parto.</p></div>
-        <div><h3>Observaciones con contexto</h3><p>Los patrones descritos en la literatura clínica, como el temblor fino del recién nacido o una clara preferencia por girar la cabeza hacia un lado, incluyen por qué se mencionan y qué puedes hacer. Describen; no diagnostican.</p></div>
-        <div><h3>Fechas que se adaptan a la vida real</h3><p>MoveGrow lee la fecha de grabación del video. Si falta, indica el día, la edad de tu bebé en días o simplemente “unas seis semanas”.</p></div>
-        <div><h3>Comparte solo lo que elijas</h3><p>Exporta un video con el esqueleto y los gráficos, o una sola imagen con los gráficos de crecimiento para llevar a la revisión.</p></div>
-      </div>
-    </div>
-  </section>
+<section class="section page" id="shows" aria-labelledby="shows-title">
+<div class="section-head"><h2 id="shows-title">Lo que MoveGrow te muestra</h2><p>Todo se calcula en tu iPhone, a partir de los videos que eliges.</p></div>
+<div class="shows">
+<dl class="feature-list">
+<div><dt>Un esqueleto sobre el video</dt><dd>Ve exactamente qué se siguió, momento a momento.</dd></div>
+<div><dt>Una línea de tiempo para todo</dt><dd>Velocidad de las extremidades, ángulos de las articulaciones, equilibrio entre izquierda y derecha y dirección de la cabeza, alineados bajo el video.</dd></div>
+<div><dt>El crecimiento en el tiempo</dt><dd>Tendencias por fecha o por edad, con edad corregida para bebés que nacieron antes de tiempo.</dd></div>
+<div><dt>Observaciones con contexto</dt><dd>Descripciones sencillas de patrones, nunca un diagnóstico.</dd></div>
+<div><dt>Fechas que encajan</dt><dd>Si un video no tiene fecha, añade el día, la edad en días o una fecha aproximada.</dd></div>
+<div><dt>Exporta lo que elijas</dt><dd>Un video con el esqueleto y las gráficas, o el original, solo cuando lo pides.</dd></div>
+</dl>
+<figure class="timeline-card">
+<svg viewBox="0 0 560 288" role="img" aria-label="Gráfica: la velocidad de cada brazo y cada pierna durante un minuto de video." class="tl"><rect class="tl-lane" x="92" y="18" width="456" height="50" rx="8"/><text class="tl-name" x="0" y="47.0">Brazo izq.</text><path class="tl-area tl-la" d="M92.0 55.6 L93.9 55.0 L95.8 54.6 L97.7 54.2 L99.6 53.9 L101.5 53.8 L103.4 53.7 L105.3 53.8 L107.2 53.9 L109.1 54.0 L111.0 54.1 L112.9 54.1 L114.8 54.2 L116.7 54.2 L118.6 54.4 L120.5 54.6 L122.4 54.6 L124.3 54.3 L126.2 53.1 L128.1 51.1 L130.0 48.6 L131.9 46.2 L133.8 44.6 L135.7 44.4 L137.6 45.3 L139.5 46.5 L141.4 46.8 L143.3 45.6 L145.2 43.0 L147.1 40.2 L149.0 38.4 L150.9 38.6 L152.8 40.7 L154.7 44.2 L156.6 47.8 L158.5 50.5 L160.4 52.2 L162.3 53.0 L164.2 53.6 L166.1 54.4 L168.0 55.5 L169.9 57.0 L171.8 58.5 L173.7 59.8 L175.6 60.7 L177.5 61.3 L179.4 61.6 L181.3 61.7 L183.2 61.8 L185.1 61.7 L187.0 61.5 L188.9 61.2 L190.8 60.8 L192.7 60.4 L194.6 60.0 L196.5 59.5 L198.4 59.1 L200.3 58.7 L202.2 58.4 L204.1 58.2 L206.0 58.0 L207.9 57.9 L209.8 57.9 L211.7 58.0 L213.6 58.2 L215.5 58.4 L217.4 58.6 L219.3 58.8 L221.2 59.1 L223.1 59.3 L225.0 59.4 L226.9 59.5 L228.8 59.5 L230.7 59.4 L232.6 59.3 L234.5 59.0 L236.4 58.6 L238.3 58.1 L240.2 57.6 L242.1 57.0 L244.0 56.4 L245.9 55.8 L247.8 55.2 L249.7 54.6 L251.6 54.0 L253.5 53.6 L255.4 53.2 L257.3 52.9 L259.2 52.7 L261.1 52.7 L263.0 52.7 L264.9 52.9 L266.8 53.1 L268.7 53.5 L270.6 53.9 L272.5 54.1 L274.4 54.1 L276.3 53.8 L278.2 53.5 L280.1 53.2 L282.0 53.1 L283.9 53.4 L285.8 53.8 L287.7 53.9 L289.6 53.2 L291.5 51.4 L293.4 48.6 L295.3 45.3 L297.2 42.6 L299.1 41.3 L301.0 41.8 L302.9 43.5 L304.8 45.4 L306.7 46.1 L308.6 45.0 L310.5 42.1 L312.4 38.7 L314.3 36.2 L316.2 36.0 L318.1 38.2 L320.0 42.2 L321.9 46.6 L323.8 50.1 L325.7 51.9 L327.6 52.1 L329.5 51.5 L331.4 51.1 L333.3 51.6 L335.2 53.1 L337.1 55.3 L339.0 57.4 L340.9 59.0 L342.8 59.8 L344.7 59.9 L346.6 59.5 L348.5 59.1 L350.4 58.6 L352.3 58.3 L354.2 58.1 L356.1 57.9 L358.0 57.7 L359.9 57.4 L361.8 57.1 L363.7 56.8 L365.6 56.5 L367.5 56.4 L369.4 56.4 L371.3 56.4 L373.2 56.5 L375.1 56.7 L377.0 56.9 L378.9 57.2 L380.8 57.4 L382.7 57.6 L384.6 57.7 L386.5 57.8 L388.4 57.9 L390.3 57.8 L392.2 57.7 L394.1 57.4 L396.0 57.1 L397.9 56.7 L399.8 56.3 L401.7 55.8 L403.6 55.3 L405.5 54.7 L407.4 54.2 L409.3 53.8 L411.2 53.4 L413.1 53.1 L415.0 52.9 L416.9 52.8 L418.8 52.7 L420.7 52.6 L422.6 52.5 L424.5 52.3 L426.4 52.1 L428.3 52.1 L430.2 52.3 L432.1 52.9 L434.0 53.4 L435.9 53.6 L437.8 52.8 L439.7 51.1 L441.6 48.9 L443.5 47.0 L445.4 46.2 L447.3 47.1 L449.2 49.0 L451.1 51.3 L453.0 52.7 L454.9 52.9 L456.8 52.1 L458.7 51.0 L460.6 50.5 L462.5 51.0 L464.4 52.2 L466.3 53.8 L468.2 55.3 L470.1 56.3 L472.0 57.0 L473.9 57.4 L475.8 57.8 L477.7 58.2 L479.6 58.8 L481.5 59.3 L483.4 59.9 L485.3 60.4 L487.2 60.9 L489.1 61.3 L491.0 61.6 L492.9 61.8 L494.8 61.9 L496.7 61.9 L498.6 61.8 L500.5 61.5 L502.4 61.2 L504.3 60.7 L506.2 60.2 L508.1 59.6 L510.0 59.0 L511.9 58.3 L513.8 57.6 L515.7 57.0 L517.6 56.4 L519.5 55.9 L521.4 55.5 L523.3 55.1 L525.2 54.9 L527.1 54.8 L529.0 54.7 L530.9 54.8 L532.8 55.0 L534.7 55.2 L536.6 55.4 L538.5 55.7 L540.4 56.0 L542.3 56.3 L544.2 56.5 L546.1 56.7 L548.0 56.8 L548.0 66.0 L92.0 66.0 Z"/><path class="tl-line tl-la" d="M92.0 55.6 L93.9 55.0 L95.8 54.6 L97.7 54.2 L99.6 53.9 L101.5 53.8 L103.4 53.7 L105.3 53.8 L107.2 53.9 L109.1 54.0 L111.0 54.1 L112.9 54.1 L114.8 54.2 L116.7 54.2 L118.6 54.4 L120.5 54.6 L122.4 54.6 L124.3 54.3 L126.2 53.1 L128.1 51.1 L130.0 48.6 L131.9 46.2 L133.8 44.6 L135.7 44.4 L137.6 45.3 L139.5 46.5 L141.4 46.8 L143.3 45.6 L145.2 43.0 L147.1 40.2 L149.0 38.4 L150.9 38.6 L152.8 40.7 L154.7 44.2 L156.6 47.8 L158.5 50.5 L160.4 52.2 L162.3 53.0 L164.2 53.6 L166.1 54.4 L168.0 55.5 L169.9 57.0 L171.8 58.5 L173.7 59.8 L175.6 60.7 L177.5 61.3 L179.4 61.6 L181.3 61.7 L183.2 61.8 L185.1 61.7 L187.0 61.5 L188.9 61.2 L190.8 60.8 L192.7 60.4 L194.6 60.0 L196.5 59.5 L198.4 59.1 L200.3 58.7 L202.2 58.4 L204.1 58.2 L206.0 58.0 L207.9 57.9 L209.8 57.9 L211.7 58.0 L213.6 58.2 L215.5 58.4 L217.4 58.6 L219.3 58.8 L221.2 59.1 L223.1 59.3 L225.0 59.4 L226.9 59.5 L228.8 59.5 L230.7 59.4 L232.6 59.3 L234.5 59.0 L236.4 58.6 L238.3 58.1 L240.2 57.6 L242.1 57.0 L244.0 56.4 L245.9 55.8 L247.8 55.2 L249.7 54.6 L251.6 54.0 L253.5 53.6 L255.4 53.2 L257.3 52.9 L259.2 52.7 L261.1 52.7 L263.0 52.7 L264.9 52.9 L266.8 53.1 L268.7 53.5 L270.6 53.9 L272.5 54.1 L274.4 54.1 L276.3 53.8 L278.2 53.5 L280.1 53.2 L282.0 53.1 L283.9 53.4 L285.8 53.8 L287.7 53.9 L289.6 53.2 L291.5 51.4 L293.4 48.6 L295.3 45.3 L297.2 42.6 L299.1 41.3 L301.0 41.8 L302.9 43.5 L304.8 45.4 L306.7 46.1 L308.6 45.0 L310.5 42.1 L312.4 38.7 L314.3 36.2 L316.2 36.0 L318.1 38.2 L320.0 42.2 L321.9 46.6 L323.8 50.1 L325.7 51.9 L327.6 52.1 L329.5 51.5 L331.4 51.1 L333.3 51.6 L335.2 53.1 L337.1 55.3 L339.0 57.4 L340.9 59.0 L342.8 59.8 L344.7 59.9 L346.6 59.5 L348.5 59.1 L350.4 58.6 L352.3 58.3 L354.2 58.1 L356.1 57.9 L358.0 57.7 L359.9 57.4 L361.8 57.1 L363.7 56.8 L365.6 56.5 L367.5 56.4 L369.4 56.4 L371.3 56.4 L373.2 56.5 L375.1 56.7 L377.0 56.9 L378.9 57.2 L380.8 57.4 L382.7 57.6 L384.6 57.7 L386.5 57.8 L388.4 57.9 L390.3 57.8 L392.2 57.7 L394.1 57.4 L396.0 57.1 L397.9 56.7 L399.8 56.3 L401.7 55.8 L403.6 55.3 L405.5 54.7 L407.4 54.2 L409.3 53.8 L411.2 53.4 L413.1 53.1 L415.0 52.9 L416.9 52.8 L418.8 52.7 L420.7 52.6 L422.6 52.5 L424.5 52.3 L426.4 52.1 L428.3 52.1 L430.2 52.3 L432.1 52.9 L434.0 53.4 L435.9 53.6 L437.8 52.8 L439.7 51.1 L441.6 48.9 L443.5 47.0 L445.4 46.2 L447.3 47.1 L449.2 49.0 L451.1 51.3 L453.0 52.7 L454.9 52.9 L456.8 52.1 L458.7 51.0 L460.6 50.5 L462.5 51.0 L464.4 52.2 L466.3 53.8 L468.2 55.3 L470.1 56.3 L472.0 57.0 L473.9 57.4 L475.8 57.8 L477.7 58.2 L479.6 58.8 L481.5 59.3 L483.4 59.9 L485.3 60.4 L487.2 60.9 L489.1 61.3 L491.0 61.6 L492.9 61.8 L494.8 61.9 L496.7 61.9 L498.6 61.8 L500.5 61.5 L502.4 61.2 L504.3 60.7 L506.2 60.2 L508.1 59.6 L510.0 59.0 L511.9 58.3 L513.8 57.6 L515.7 57.0 L517.6 56.4 L519.5 55.9 L521.4 55.5 L523.3 55.1 L525.2 54.9 L527.1 54.8 L529.0 54.7 L530.9 54.8 L532.8 55.0 L534.7 55.2 L536.6 55.4 L538.5 55.7 L540.4 56.0 L542.3 56.3 L544.2 56.5 L546.1 56.7 L548.0 56.8"/><rect class="tl-lane" x="92" y="80" width="456" height="50" rx="8"/><text class="tl-name" x="0" y="109.0">Brazo der.</text><path class="tl-area tl-ra" d="M92.0 117.7 L93.9 118.1 L95.8 118.5 L97.7 118.8 L99.6 119.0 L101.5 119.2 L103.4 119.3 L105.3 119.3 L107.2 119.2 L109.1 119.1 L111.0 118.9 L112.9 118.6 L114.8 118.4 L116.7 118.2 L118.6 118.0 L120.5 117.8 L122.4 117.7 L124.3 117.7 L126.2 117.7 L128.1 117.8 L130.0 118.0 L131.9 118.2 L133.8 118.6 L135.7 119.0 L137.6 119.4 L139.5 119.5 L141.4 119.2 L143.3 118.4 L145.2 117.2 L147.1 116.1 L149.0 115.5 L150.9 115.8 L152.8 116.7 L154.7 117.4 L156.6 117.0 L158.5 115.3 L160.4 112.7 L162.3 110.3 L164.2 109.1 L166.1 109.8 L168.0 111.8 L169.9 114.2 L171.8 116.2 L173.7 117.2 L175.6 117.4 L177.5 117.2 L179.4 117.1 L181.3 117.3 L183.2 117.7 L185.1 118.2 L187.0 118.7 L188.9 119.1 L190.8 119.4 L192.7 119.7 L194.6 119.9 L196.5 120.2 L198.4 120.4 L200.3 120.5 L202.2 120.6 L204.1 120.6 L206.0 120.6 L207.9 120.4 L209.8 120.1 L211.7 119.8 L213.6 119.3 L215.5 118.8 L217.4 118.3 L219.3 117.7 L221.2 117.2 L223.1 116.6 L225.0 116.1 L226.9 115.6 L228.8 115.3 L230.7 115.0 L232.6 114.8 L234.5 114.8 L236.4 114.9 L238.3 115.1 L240.2 115.4 L242.1 115.8 L244.0 116.3 L245.9 116.8 L247.8 117.4 L249.7 117.9 L251.6 118.5 L253.5 119.1 L255.4 119.6 L257.3 120.0 L259.2 120.3 L261.1 120.6 L263.0 120.7 L264.9 120.8 L266.8 120.7 L268.7 120.6 L270.6 120.5 L272.5 120.3 L274.4 120.1 L276.3 119.8 L278.2 119.6 L280.1 119.4 L282.0 119.3 L283.9 119.3 L285.8 119.3 L287.7 119.3 L289.6 119.3 L291.5 119.3 L293.4 119.3 L295.3 119.3 L297.2 119.5 L299.1 119.9 L301.0 120.3 L302.9 120.4 L304.8 119.8 L306.7 118.3 L308.6 115.9 L310.5 113.2 L312.4 111.0 L314.3 110.1 L316.2 110.6 L318.1 111.8 L320.0 112.6 L321.9 111.7 L323.8 108.7 L325.7 104.1 L327.6 99.7 L329.5 97.0 L331.4 97.1 L333.3 99.8 L335.2 103.7 L337.1 107.3 L339.0 109.3 L340.9 109.7 L342.8 109.1 L344.7 108.5 L346.6 108.7 L348.5 109.9 L350.4 111.8 L352.3 113.9 L354.2 115.7 L356.1 116.9 L358.0 117.7 L359.9 118.1 L361.8 118.3 L363.7 118.5 L365.6 118.6 L367.5 118.7 L369.4 118.7 L371.3 118.5 L373.2 118.3 L375.1 117.9 L377.0 117.5 L378.9 117.1 L380.8 116.7 L382.7 116.3 L384.6 115.9 L386.5 115.6 L388.4 115.4 L390.3 115.3 L392.2 115.3 L394.1 115.4 L396.0 115.7 L397.9 116.0 L399.8 116.5 L401.7 117.0 L403.6 117.6 L405.5 118.2 L407.4 118.9 L409.3 119.6 L411.2 120.2 L413.1 120.8 L415.0 121.3 L416.9 121.7 L418.8 122.1 L420.7 122.3 L422.6 122.5 L424.5 122.5 L426.4 122.4 L428.3 122.3 L430.2 122.1 L432.1 121.8 L434.0 121.5 L435.9 121.2 L437.8 120.9 L439.7 120.6 L441.6 120.4 L443.5 120.2 L445.4 120.1 L447.3 120.1 L449.2 120.1 L451.1 120.1 L453.0 120.0 L454.9 119.7 L456.8 119.3 L458.7 118.8 L460.6 118.4 L462.5 118.5 L464.4 118.9 L466.3 119.3 L468.2 119.3 L470.1 118.3 L472.0 116.3 L473.9 113.9 L475.8 111.7 L477.7 110.6 L479.6 110.8 L481.5 112.0 L483.4 113.5 L485.3 114.4 L487.2 114.2 L489.1 113.3 L491.0 112.0 L492.9 111.2 L494.8 111.1 L496.7 111.7 L498.6 112.7 L500.5 113.7 L502.4 114.5 L504.3 115.0 L506.2 115.4 L508.1 115.6 L510.0 116.0 L511.9 116.4 L513.8 116.9 L515.7 117.4 L517.6 117.8 L519.5 118.2 L521.4 118.5 L523.3 118.7 L525.2 118.8 L527.1 118.8 L529.0 118.8 L530.9 118.6 L532.8 118.4 L534.7 118.2 L536.6 117.9 L538.5 117.6 L540.4 117.3 L542.3 117.0 L544.2 116.8 L546.1 116.7 L548.0 116.6 L548.0 128.0 L92.0 128.0 Z"/><path class="tl-line tl-ra tl-dash" d="M92.0 117.7 L93.9 118.1 L95.8 118.5 L97.7 118.8 L99.6 119.0 L101.5 119.2 L103.4 119.3 L105.3 119.3 L107.2 119.2 L109.1 119.1 L111.0 118.9 L112.9 118.6 L114.8 118.4 L116.7 118.2 L118.6 118.0 L120.5 117.8 L122.4 117.7 L124.3 117.7 L126.2 117.7 L128.1 117.8 L130.0 118.0 L131.9 118.2 L133.8 118.6 L135.7 119.0 L137.6 119.4 L139.5 119.5 L141.4 119.2 L143.3 118.4 L145.2 117.2 L147.1 116.1 L149.0 115.5 L150.9 115.8 L152.8 116.7 L154.7 117.4 L156.6 117.0 L158.5 115.3 L160.4 112.7 L162.3 110.3 L164.2 109.1 L166.1 109.8 L168.0 111.8 L169.9 114.2 L171.8 116.2 L173.7 117.2 L175.6 117.4 L177.5 117.2 L179.4 117.1 L181.3 117.3 L183.2 117.7 L185.1 118.2 L187.0 118.7 L188.9 119.1 L190.8 119.4 L192.7 119.7 L194.6 119.9 L196.5 120.2 L198.4 120.4 L200.3 120.5 L202.2 120.6 L204.1 120.6 L206.0 120.6 L207.9 120.4 L209.8 120.1 L211.7 119.8 L213.6 119.3 L215.5 118.8 L217.4 118.3 L219.3 117.7 L221.2 117.2 L223.1 116.6 L225.0 116.1 L226.9 115.6 L228.8 115.3 L230.7 115.0 L232.6 114.8 L234.5 114.8 L236.4 114.9 L238.3 115.1 L240.2 115.4 L242.1 115.8 L244.0 116.3 L245.9 116.8 L247.8 117.4 L249.7 117.9 L251.6 118.5 L253.5 119.1 L255.4 119.6 L257.3 120.0 L259.2 120.3 L261.1 120.6 L263.0 120.7 L264.9 120.8 L266.8 120.7 L268.7 120.6 L270.6 120.5 L272.5 120.3 L274.4 120.1 L276.3 119.8 L278.2 119.6 L280.1 119.4 L282.0 119.3 L283.9 119.3 L285.8 119.3 L287.7 119.3 L289.6 119.3 L291.5 119.3 L293.4 119.3 L295.3 119.3 L297.2 119.5 L299.1 119.9 L301.0 120.3 L302.9 120.4 L304.8 119.8 L306.7 118.3 L308.6 115.9 L310.5 113.2 L312.4 111.0 L314.3 110.1 L316.2 110.6 L318.1 111.8 L320.0 112.6 L321.9 111.7 L323.8 108.7 L325.7 104.1 L327.6 99.7 L329.5 97.0 L331.4 97.1 L333.3 99.8 L335.2 103.7 L337.1 107.3 L339.0 109.3 L340.9 109.7 L342.8 109.1 L344.7 108.5 L346.6 108.7 L348.5 109.9 L350.4 111.8 L352.3 113.9 L354.2 115.7 L356.1 116.9 L358.0 117.7 L359.9 118.1 L361.8 118.3 L363.7 118.5 L365.6 118.6 L367.5 118.7 L369.4 118.7 L371.3 118.5 L373.2 118.3 L375.1 117.9 L377.0 117.5 L378.9 117.1 L380.8 116.7 L382.7 116.3 L384.6 115.9 L386.5 115.6 L388.4 115.4 L390.3 115.3 L392.2 115.3 L394.1 115.4 L396.0 115.7 L397.9 116.0 L399.8 116.5 L401.7 117.0 L403.6 117.6 L405.5 118.2 L407.4 118.9 L409.3 119.6 L411.2 120.2 L413.1 120.8 L415.0 121.3 L416.9 121.7 L418.8 122.1 L420.7 122.3 L422.6 122.5 L424.5 122.5 L426.4 122.4 L428.3 122.3 L430.2 122.1 L432.1 121.8 L434.0 121.5 L435.9 121.2 L437.8 120.9 L439.7 120.6 L441.6 120.4 L443.5 120.2 L445.4 120.1 L447.3 120.1 L449.2 120.1 L451.1 120.1 L453.0 120.0 L454.9 119.7 L456.8 119.3 L458.7 118.8 L460.6 118.4 L462.5 118.5 L464.4 118.9 L466.3 119.3 L468.2 119.3 L470.1 118.3 L472.0 116.3 L473.9 113.9 L475.8 111.7 L477.7 110.6 L479.6 110.8 L481.5 112.0 L483.4 113.5 L485.3 114.4 L487.2 114.2 L489.1 113.3 L491.0 112.0 L492.9 111.2 L494.8 111.1 L496.7 111.7 L498.6 112.7 L500.5 113.7 L502.4 114.5 L504.3 115.0 L506.2 115.4 L508.1 115.6 L510.0 116.0 L511.9 116.4 L513.8 116.9 L515.7 117.4 L517.6 117.8 L519.5 118.2 L521.4 118.5 L523.3 118.7 L525.2 118.8 L527.1 118.8 L529.0 118.8 L530.9 118.6 L532.8 118.4 L534.7 118.2 L536.6 117.9 L538.5 117.6 L540.4 117.3 L542.3 117.0 L544.2 116.8 L546.1 116.7 L548.0 116.6"/><rect class="tl-lane" x="92" y="142" width="456" height="50" rx="8"/><text class="tl-name" x="0" y="171.0">Pierna izq.</text><path class="tl-area tl-ll" d="M92.0 181.6 L93.9 181.5 L95.8 181.3 L97.7 181.1 L99.6 180.9 L101.5 180.6 L103.4 180.5 L105.3 180.3 L107.2 180.3 L109.1 180.3 L111.0 180.4 L112.9 180.6 L114.8 180.9 L116.7 181.3 L118.6 181.8 L120.5 182.3 L122.4 182.9 L124.3 183.4 L126.2 184.0 L128.1 184.6 L130.0 185.1 L131.9 185.6 L133.8 185.9 L135.7 186.2 L137.6 186.3 L139.5 186.3 L141.4 186.2 L143.3 186.0 L145.2 185.6 L147.1 185.2 L149.0 184.7 L150.9 184.1 L152.8 183.5 L154.7 182.8 L156.6 182.0 L158.5 181.1 L160.4 180.1 L162.3 179.2 L164.2 178.5 L166.1 178.1 L168.0 178.0 L169.9 178.1 L171.8 177.8 L173.7 177.0 L175.6 175.4 L177.5 173.2 L179.4 170.9 L181.3 169.3 L183.2 169.0 L185.1 169.9 L187.0 171.4 L188.9 172.3 L190.8 171.5 L192.7 168.6 L194.6 163.9 L196.5 158.8 L198.4 155.1 L200.3 154.0 L202.2 155.6 L204.1 159.1 L206.0 162.5 L207.9 164.2 L209.8 163.2 L211.7 160.1 L213.6 156.3 L215.5 153.6 L217.4 153.3 L219.3 155.8 L221.2 160.0 L223.1 164.7 L225.0 168.4 L226.9 170.4 L228.8 170.9 L230.7 170.6 L232.6 170.4 L234.5 171.0 L236.4 172.4 L238.3 174.3 L240.2 176.4 L242.1 178.2 L244.0 179.2 L245.9 179.4 L247.8 178.4 L249.7 176.4 L251.6 173.8 L253.5 171.3 L255.4 169.6 L257.3 169.3 L259.2 170.3 L261.1 171.7 L263.0 172.3 L264.9 171.3 L266.8 168.8 L268.7 165.8 L270.6 163.9 L272.5 164.1 L274.4 166.6 L276.3 170.5 L278.2 174.4 L280.1 177.5 L282.0 179.4 L283.9 180.3 L285.8 180.8 L287.7 181.5 L289.6 182.4 L291.5 183.5 L293.4 184.5 L295.3 185.2 L297.2 185.6 L299.1 185.6 L301.0 185.5 L302.9 185.2 L304.8 184.7 L306.7 184.2 L308.6 183.6 L310.5 183.0 L312.4 182.4 L314.3 181.7 L316.2 181.1 L318.1 180.5 L320.0 180.0 L321.9 179.6 L323.8 179.2 L325.7 178.9 L327.6 178.7 L329.5 178.7 L331.4 178.7 L333.3 178.9 L335.2 179.1 L337.1 179.3 L339.0 179.4 L340.9 179.3 L342.8 179.1 L344.7 178.8 L346.6 178.5 L348.5 178.3 L350.4 178.3 L352.3 178.4 L354.2 178.3 L356.1 177.7 L358.0 176.4 L359.9 174.4 L361.8 172.0 L363.7 169.8 L365.6 168.3 L367.5 168.0 L369.4 168.6 L371.3 169.5 L373.2 169.8 L375.1 168.7 L377.0 166.0 L378.9 162.2 L380.8 158.7 L382.7 156.8 L384.6 157.3 L386.5 160.0 L388.4 163.9 L390.3 167.4 L392.2 168.9 L394.1 167.9 L396.0 164.9 L397.9 161.4 L399.8 159.2 L401.7 159.4 L403.6 162.1 L405.5 166.4 L407.4 170.8 L409.3 173.7 L411.2 174.3 L413.1 172.9 L415.0 170.7 L416.9 168.8 L418.8 168.2 L420.7 169.4 L422.6 171.7 L424.5 174.4 L426.4 176.5 L428.3 177.8 L430.2 178.0 L432.1 177.8 L434.0 177.5 L435.9 177.6 L437.8 178.3 L439.7 179.4 L441.6 180.7 L443.5 182.0 L445.4 182.9 L447.3 183.5 L449.2 183.8 L451.1 183.9 L453.0 184.0 L454.9 184.0 L456.8 184.0 L458.7 184.0 L460.6 183.8 L462.5 183.4 L464.4 183.0 L466.3 182.4 L468.2 181.8 L470.1 181.1 L472.0 180.4 L473.9 179.8 L475.8 179.2 L477.7 178.7 L479.6 178.3 L481.5 177.9 L483.4 177.7 L485.3 177.6 L487.2 177.6 L489.1 177.7 L491.0 177.8 L492.9 178.1 L494.8 178.5 L496.7 178.8 L498.6 179.2 L500.5 179.6 L502.4 180.0 L504.3 180.3 L506.2 180.6 L508.1 180.8 L510.0 181.0 L511.9 181.0 L513.8 181.0 L515.7 180.8 L517.6 180.7 L519.5 180.4 L521.4 180.2 L523.3 179.9 L525.2 179.6 L527.1 179.4 L529.0 179.2 L530.9 179.1 L532.8 179.1 L534.7 179.2 L536.6 179.4 L538.5 179.6 L540.4 180.0 L542.3 180.5 L544.2 181.0 L546.1 181.6 L548.0 182.3 L548.0 190.0 L92.0 190.0 Z"/><path class="tl-line tl-ll" d="M92.0 181.6 L93.9 181.5 L95.8 181.3 L97.7 181.1 L99.6 180.9 L101.5 180.6 L103.4 180.5 L105.3 180.3 L107.2 180.3 L109.1 180.3 L111.0 180.4 L112.9 180.6 L114.8 180.9 L116.7 181.3 L118.6 181.8 L120.5 182.3 L122.4 182.9 L124.3 183.4 L126.2 184.0 L128.1 184.6 L130.0 185.1 L131.9 185.6 L133.8 185.9 L135.7 186.2 L137.6 186.3 L139.5 186.3 L141.4 186.2 L143.3 186.0 L145.2 185.6 L147.1 185.2 L149.0 184.7 L150.9 184.1 L152.8 183.5 L154.7 182.8 L156.6 182.0 L158.5 181.1 L160.4 180.1 L162.3 179.2 L164.2 178.5 L166.1 178.1 L168.0 178.0 L169.9 178.1 L171.8 177.8 L173.7 177.0 L175.6 175.4 L177.5 173.2 L179.4 170.9 L181.3 169.3 L183.2 169.0 L185.1 169.9 L187.0 171.4 L188.9 172.3 L190.8 171.5 L192.7 168.6 L194.6 163.9 L196.5 158.8 L198.4 155.1 L200.3 154.0 L202.2 155.6 L204.1 159.1 L206.0 162.5 L207.9 164.2 L209.8 163.2 L211.7 160.1 L213.6 156.3 L215.5 153.6 L217.4 153.3 L219.3 155.8 L221.2 160.0 L223.1 164.7 L225.0 168.4 L226.9 170.4 L228.8 170.9 L230.7 170.6 L232.6 170.4 L234.5 171.0 L236.4 172.4 L238.3 174.3 L240.2 176.4 L242.1 178.2 L244.0 179.2 L245.9 179.4 L247.8 178.4 L249.7 176.4 L251.6 173.8 L253.5 171.3 L255.4 169.6 L257.3 169.3 L259.2 170.3 L261.1 171.7 L263.0 172.3 L264.9 171.3 L266.8 168.8 L268.7 165.8 L270.6 163.9 L272.5 164.1 L274.4 166.6 L276.3 170.5 L278.2 174.4 L280.1 177.5 L282.0 179.4 L283.9 180.3 L285.8 180.8 L287.7 181.5 L289.6 182.4 L291.5 183.5 L293.4 184.5 L295.3 185.2 L297.2 185.6 L299.1 185.6 L301.0 185.5 L302.9 185.2 L304.8 184.7 L306.7 184.2 L308.6 183.6 L310.5 183.0 L312.4 182.4 L314.3 181.7 L316.2 181.1 L318.1 180.5 L320.0 180.0 L321.9 179.6 L323.8 179.2 L325.7 178.9 L327.6 178.7 L329.5 178.7 L331.4 178.7 L333.3 178.9 L335.2 179.1 L337.1 179.3 L339.0 179.4 L340.9 179.3 L342.8 179.1 L344.7 178.8 L346.6 178.5 L348.5 178.3 L350.4 178.3 L352.3 178.4 L354.2 178.3 L356.1 177.7 L358.0 176.4 L359.9 174.4 L361.8 172.0 L363.7 169.8 L365.6 168.3 L367.5 168.0 L369.4 168.6 L371.3 169.5 L373.2 169.8 L375.1 168.7 L377.0 166.0 L378.9 162.2 L380.8 158.7 L382.7 156.8 L384.6 157.3 L386.5 160.0 L388.4 163.9 L390.3 167.4 L392.2 168.9 L394.1 167.9 L396.0 164.9 L397.9 161.4 L399.8 159.2 L401.7 159.4 L403.6 162.1 L405.5 166.4 L407.4 170.8 L409.3 173.7 L411.2 174.3 L413.1 172.9 L415.0 170.7 L416.9 168.8 L418.8 168.2 L420.7 169.4 L422.6 171.7 L424.5 174.4 L426.4 176.5 L428.3 177.8 L430.2 178.0 L432.1 177.8 L434.0 177.5 L435.9 177.6 L437.8 178.3 L439.7 179.4 L441.6 180.7 L443.5 182.0 L445.4 182.9 L447.3 183.5 L449.2 183.8 L451.1 183.9 L453.0 184.0 L454.9 184.0 L456.8 184.0 L458.7 184.0 L460.6 183.8 L462.5 183.4 L464.4 183.0 L466.3 182.4 L468.2 181.8 L470.1 181.1 L472.0 180.4 L473.9 179.8 L475.8 179.2 L477.7 178.7 L479.6 178.3 L481.5 177.9 L483.4 177.7 L485.3 177.6 L487.2 177.6 L489.1 177.7 L491.0 177.8 L492.9 178.1 L494.8 178.5 L496.7 178.8 L498.6 179.2 L500.5 179.6 L502.4 180.0 L504.3 180.3 L506.2 180.6 L508.1 180.8 L510.0 181.0 L511.9 181.0 L513.8 181.0 L515.7 180.8 L517.6 180.7 L519.5 180.4 L521.4 180.2 L523.3 179.9 L525.2 179.6 L527.1 179.4 L529.0 179.2 L530.9 179.1 L532.8 179.1 L534.7 179.2 L536.6 179.4 L538.5 179.6 L540.4 180.0 L542.3 180.5 L544.2 181.0 L546.1 181.6 L548.0 182.3"/><rect class="tl-lane" x="92" y="204" width="456" height="50" rx="8"/><text class="tl-name" x="0" y="233.0">Pierna der.</text><path class="tl-area tl-rl" d="M92.0 244.4 L93.9 244.9 L95.8 245.4 L97.7 245.9 L99.6 246.5 L101.5 247.0 L103.4 247.4 L105.3 247.8 L107.2 248.1 L109.1 248.2 L111.0 248.3 L112.9 248.3 L114.8 248.1 L116.7 247.8 L118.6 247.4 L120.5 247.0 L122.4 246.4 L124.3 245.8 L126.2 245.2 L128.1 244.6 L130.0 244.0 L131.9 243.4 L133.8 242.9 L135.7 242.5 L137.6 242.2 L139.5 241.9 L141.4 241.8 L143.3 241.8 L145.2 241.8 L147.1 241.9 L149.0 242.1 L150.9 242.3 L152.8 242.6 L154.7 242.8 L156.6 243.0 L158.5 243.1 L160.4 243.2 L162.3 243.2 L164.2 243.2 L166.1 243.0 L168.0 242.8 L169.9 242.3 L171.8 241.7 L173.7 240.9 L175.6 240.0 L177.5 239.1 L179.4 238.4 L181.3 237.8 L183.2 237.4 L185.1 237.0 L187.0 236.1 L188.9 234.4 L190.8 232.1 L192.7 229.6 L194.6 227.6 L196.5 226.8 L198.4 227.6 L200.3 229.4 L202.2 231.3 L204.1 232.1 L206.0 230.9 L207.9 227.9 L209.8 224.2 L211.7 221.6 L213.6 221.2 L215.5 223.6 L217.4 227.7 L219.3 232.1 L221.2 235.1 L223.1 236.0 L225.0 235.1 L226.9 233.3 L228.8 232.0 L230.7 232.0 L232.6 233.5 L234.5 235.8 L236.4 238.3 L238.3 240.1 L240.2 241.2 L242.1 241.4 L244.0 241.3 L245.9 241.1 L247.8 241.0 L249.7 241.1 L251.6 241.4 L253.5 241.8 L255.4 242.4 L257.3 242.9 L259.2 243.0 L261.1 242.1 L263.0 240.2 L264.9 237.2 L266.8 234.1 L268.7 231.7 L270.6 230.9 L272.5 231.8 L274.4 233.6 L276.3 234.7 L278.2 233.9 L280.1 230.8 L282.0 226.3 L283.9 222.1 L285.8 219.8 L287.7 220.3 L289.6 223.3 L291.5 227.3 L293.4 230.8 L295.3 232.8 L297.2 233.2 L299.1 232.7 L301.0 232.3 L302.9 232.6 L304.8 233.7 L306.7 235.5 L308.6 237.4 L310.5 239.0 L312.4 240.1 L314.3 240.9 L316.2 241.4 L318.1 241.7 L320.0 242.0 L321.9 242.3 L323.8 242.5 L325.7 242.6 L327.6 242.6 L329.5 242.5 L331.4 242.3 L333.3 242.0 L335.2 241.7 L337.1 241.4 L339.0 241.1 L340.9 240.8 L342.8 240.6 L344.7 240.4 L346.6 240.3 L348.5 240.3 L350.4 240.5 L352.3 240.7 L354.2 240.9 L356.1 241.3 L358.0 241.6 L359.9 242.0 L361.8 242.5 L363.7 243.1 L365.6 243.8 L367.5 244.4 L369.4 244.9 L371.3 245.0 L373.2 244.7 L375.1 244.0 L377.0 243.1 L378.9 242.2 L380.8 241.8 L382.7 241.8 L384.6 242.1 L386.5 242.1 L388.4 241.2 L390.3 239.1 L392.2 235.9 L394.1 232.2 L396.0 229.2 L397.9 227.8 L399.8 228.3 L401.7 230.2 L403.6 232.4 L405.5 233.6 L407.4 232.8 L409.3 230.2 L411.2 226.9 L413.1 224.1 L415.0 223.4 L416.9 225.0 L418.8 228.5 L420.7 232.6 L422.6 235.8 L424.5 237.3 L426.4 237.0 L428.3 235.6 L430.2 234.2 L432.1 233.6 L434.0 234.2 L435.9 235.7 L437.8 237.5 L439.7 238.9 L441.6 239.6 L443.5 239.5 L445.4 238.9 L447.3 238.1 L449.2 237.6 L451.1 237.4 L453.0 237.5 L454.9 237.8 L456.8 238.1 L458.7 238.4 L460.6 238.7 L462.5 238.9 L464.4 239.2 L466.3 239.6 L468.2 240.0 L470.1 240.6 L472.0 241.1 L473.9 241.6 L475.8 242.1 L477.7 242.6 L479.6 242.9 L481.5 243.2 L483.4 243.4 L485.3 243.5 L487.2 243.5 L489.1 243.5 L491.0 243.4 L492.9 243.2 L494.8 243.0 L496.7 242.7 L498.6 242.5 L500.5 242.3 L502.4 242.2 L504.3 242.1 L506.2 242.1 L508.1 242.1 L510.0 242.3 L511.9 242.6 L513.8 242.9 L515.7 243.4 L517.6 243.9 L519.5 244.5 L521.4 245.1 L523.3 245.7 L525.2 246.3 L527.1 246.8 L529.0 247.3 L530.9 247.7 L532.8 248.1 L534.7 248.3 L536.6 248.4 L538.5 248.3 L540.4 248.2 L542.3 248.0 L544.2 247.6 L546.1 247.2 L548.0 246.7 L548.0 252.0 L92.0 252.0 Z"/><path class="tl-line tl-rl tl-dash" d="M92.0 244.4 L93.9 244.9 L95.8 245.4 L97.7 245.9 L99.6 246.5 L101.5 247.0 L103.4 247.4 L105.3 247.8 L107.2 248.1 L109.1 248.2 L111.0 248.3 L112.9 248.3 L114.8 248.1 L116.7 247.8 L118.6 247.4 L120.5 247.0 L122.4 246.4 L124.3 245.8 L126.2 245.2 L128.1 244.6 L130.0 244.0 L131.9 243.4 L133.8 242.9 L135.7 242.5 L137.6 242.2 L139.5 241.9 L141.4 241.8 L143.3 241.8 L145.2 241.8 L147.1 241.9 L149.0 242.1 L150.9 242.3 L152.8 242.6 L154.7 242.8 L156.6 243.0 L158.5 243.1 L160.4 243.2 L162.3 243.2 L164.2 243.2 L166.1 243.0 L168.0 242.8 L169.9 242.3 L171.8 241.7 L173.7 240.9 L175.6 240.0 L177.5 239.1 L179.4 238.4 L181.3 237.8 L183.2 237.4 L185.1 237.0 L187.0 236.1 L188.9 234.4 L190.8 232.1 L192.7 229.6 L194.6 227.6 L196.5 226.8 L198.4 227.6 L200.3 229.4 L202.2 231.3 L204.1 232.1 L206.0 230.9 L207.9 227.9 L209.8 224.2 L211.7 221.6 L213.6 221.2 L215.5 223.6 L217.4 227.7 L219.3 232.1 L221.2 235.1 L223.1 236.0 L225.0 235.1 L226.9 233.3 L228.8 232.0 L230.7 232.0 L232.6 233.5 L234.5 235.8 L236.4 238.3 L238.3 240.1 L240.2 241.2 L242.1 241.4 L244.0 241.3 L245.9 241.1 L247.8 241.0 L249.7 241.1 L251.6 241.4 L253.5 241.8 L255.4 242.4 L257.3 242.9 L259.2 243.0 L261.1 242.1 L263.0 240.2 L264.9 237.2 L266.8 234.1 L268.7 231.7 L270.6 230.9 L272.5 231.8 L274.4 233.6 L276.3 234.7 L278.2 233.9 L280.1 230.8 L282.0 226.3 L283.9 222.1 L285.8 219.8 L287.7 220.3 L289.6 223.3 L291.5 227.3 L293.4 230.8 L295.3 232.8 L297.2 233.2 L299.1 232.7 L301.0 232.3 L302.9 232.6 L304.8 233.7 L306.7 235.5 L308.6 237.4 L310.5 239.0 L312.4 240.1 L314.3 240.9 L316.2 241.4 L318.1 241.7 L320.0 242.0 L321.9 242.3 L323.8 242.5 L325.7 242.6 L327.6 242.6 L329.5 242.5 L331.4 242.3 L333.3 242.0 L335.2 241.7 L337.1 241.4 L339.0 241.1 L340.9 240.8 L342.8 240.6 L344.7 240.4 L346.6 240.3 L348.5 240.3 L350.4 240.5 L352.3 240.7 L354.2 240.9 L356.1 241.3 L358.0 241.6 L359.9 242.0 L361.8 242.5 L363.7 243.1 L365.6 243.8 L367.5 244.4 L369.4 244.9 L371.3 245.0 L373.2 244.7 L375.1 244.0 L377.0 243.1 L378.9 242.2 L380.8 241.8 L382.7 241.8 L384.6 242.1 L386.5 242.1 L388.4 241.2 L390.3 239.1 L392.2 235.9 L394.1 232.2 L396.0 229.2 L397.9 227.8 L399.8 228.3 L401.7 230.2 L403.6 232.4 L405.5 233.6 L407.4 232.8 L409.3 230.2 L411.2 226.9 L413.1 224.1 L415.0 223.4 L416.9 225.0 L418.8 228.5 L420.7 232.6 L422.6 235.8 L424.5 237.3 L426.4 237.0 L428.3 235.6 L430.2 234.2 L432.1 233.6 L434.0 234.2 L435.9 235.7 L437.8 237.5 L439.7 238.9 L441.6 239.6 L443.5 239.5 L445.4 238.9 L447.3 238.1 L449.2 237.6 L451.1 237.4 L453.0 237.5 L454.9 237.8 L456.8 238.1 L458.7 238.4 L460.6 238.7 L462.5 238.9 L464.4 239.2 L466.3 239.6 L468.2 240.0 L470.1 240.6 L472.0 241.1 L473.9 241.6 L475.8 242.1 L477.7 242.6 L479.6 242.9 L481.5 243.2 L483.4 243.4 L485.3 243.5 L487.2 243.5 L489.1 243.5 L491.0 243.4 L492.9 243.2 L494.8 243.0 L496.7 242.7 L498.6 242.5 L500.5 242.3 L502.4 242.2 L504.3 242.1 L506.2 242.1 L508.1 242.1 L510.0 242.3 L511.9 242.6 L513.8 242.9 L515.7 243.4 L517.6 243.9 L519.5 244.5 L521.4 245.1 L523.3 245.7 L525.2 246.3 L527.1 246.8 L529.0 247.3 L530.9 247.7 L532.8 248.1 L534.7 248.3 L536.6 248.4 L538.5 248.3 L540.4 248.2 L542.3 248.0 L544.2 247.6 L546.1 247.2 L548.0 246.7"/><text class="tl-label" x="92" y="276">0:00</text><text class="tl-label" x="548" y="276" text-anchor="end">1:00</text><line class="tl-head" x1="374.7" y1="10" x2="374.7" y2="258"/><circle class="tl-knob" cx="374.7" cy="10" r="5"/></svg>
+<figcaption>La velocidad de cada extremidad durante un minuto, como la dibuja la línea de tiempo de la app bajo el video. Una ilustración, no una grabación real.</figcaption>
+</figure>
+</div>
+</section>
 
-  <section class="night" id="privacy">
-    <div class="wrap">
-      <div class="section-head"><h2>Los videos de tu bebé se quedan en tu teléfono</h2></div>
-      <ul class="facts">
-        <li><strong>Sin cuenta</strong>No hay que registrarse ni iniciar sesión.</li>
-        <li><strong>No se sube nada</strong>Los videos, el seguimiento y los resultados se crean y se guardan en tu iPhone. MoveGrow no tiene ningún servidor al que enviarlos.</li>
-        <li><strong>Sin anuncios ni rastreo</strong>La app no tiene publicidad, analítica ni rastreo entre apps. Este sitio web tampoco usa cookies.</li>
-        <li><strong>Fuera de las copias de seguridad</strong>Los datos de la app no se incluyen en las copias de seguridad automáticas, así que exporta los videos que quieras conservar antes de cambiar de teléfono.</li>
-      </ul>
-      <p class="more"><a href="privacy.html">Leer la política de privacidad</a></p>
-    </div>
-  </section>
+<section class="section page" id="privacy" aria-labelledby="privacy-title">
+<div class="promise">
+<div>
+<h2 class="big" id="privacy-title">Los videos de tu bebé se quedan en tu teléfono.</h2>
+<p class="after">MoveGrow no tiene cuenta ni servidor. El video, el seguimiento y todo lo que se calcula a partir de él viven en la app de tu iPhone. <a href="privacy.html">Lee la política de privacidad</a></p>
+</div>
+<ul class="promise-list">
+<li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/><path d="M3.5 3.5l17 17"/></svg><strong>Sin cuenta</strong><span>No hay nada en lo que registrarse.</span></li>
+<li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="M10.5 18.5h3"/><rect x="9.3" y="9.5" width="5.4" height="4.3" rx="1"/><path d="M10.4 9.5V8.3a1.6 1.6 0 0 1 3.2 0v1.2"/></svg><strong>Sin subidas</strong><span>Nada sale de tu teléfono salvo que lo compartas.</span></li>
+<li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 3.5l17 17"/><path d="M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 8.5 4.5 9.5 6-.5.8-1.6 2.3-3.2 3.6"/><path d="M6.6 7.6C4.6 8.9 3.2 10.8 2.5 12c1 1.5 4.5 6 9.5 6 1.6 0 3-.4 4.3-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><strong>Sin anuncios, analítica ni rastreo</strong><span>Ni en la app ni en este sitio.</span></li>
+<li><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4 15.5v2.8A2.2 2.2 0 0 0 6.2 20.5h11.6a2.2 2.2 0 0 0 2.2-2.2v-2.8"/></svg><strong>Fuera de las copias de seguridad</strong><span>Exporta lo que quieras conservar antes de cambiar de teléfono.</span></li>
+</ul>
+</div>
+</section>
 
-  <section>
-    <div class="wrap split">
-      <h2>Con prudencia en temas de salud</h2>
-      <div>
-        <p>MoveGrow describe el movimiento que puede ver en un video casero. No puntúa el desarrollo, no detecta enfermedades y no sustituye a una revisión. El ángulo de la cámara, la luz, la ropa y si tu bebé tiene sueño cambian lo que ve.</p>
-        <p>Cuando algo merece más atención, la app lo dice con claridad y sugiere qué probar o cuándo hablar con tu médico. Lleva el video: muestra lo que las palabras no alcanzan a describir.</p>
-        <div class="callout"><p>Si tu bebé parece encontrarse mal o ves algo urgente, llama a tu médico o al número de emergencias de tu zona. No esperes a que una app te avise.</p></div>
-      </div>
-    </div>
-  </section>
+<section class="section page" id="health" aria-labelledby="health-title">
+<div class="careful">
+<h2 id="health-title">Con cuidado en lo que toca a la salud</h2>
+<p>MoveGrow describe el movimiento. No detecta enfermedades ni sustituye una revisión. Si algo de tu bebé te preocupa, habla con tu médico; la preocupación ya es motivo suficiente. En una emergencia, llama al número de emergencias local.</p>
+</div>
+</section>
 
-  <section class="tint">
-    <div class="wrap split">
-      <h2>Código abierto, del modelo al gráfico</h2>
-      <div>
-        <p>MoveGrow es software libre bajo la Licencia Pública General Affero de GNU, versión 3. Usa el modelo de postura Ultralytics YOLO26, que funciona en el propio iPhone. Las reglas detrás de cada observación son datos abiertos, cada una con sus fuentes, y cualquiera puede leerlas.</p>
-        <p class="actions"><a class="button" href="https://github.com/seesaw-earth/MoveGrow">Ver MoveGrow en GitHub</a></p>
-      </div>
-    </div>
-  </section>
+<section class="section page" id="mac" aria-labelledby="mac-title">
+<div class="plate lab">
+<div>
+<h2 id="mac-title">MoveGrow Lab, para equipos de investigación</h2>
+<p>MoveGrow Lab es una app para Mac aparte, para equipos que graban a muchos bebés. Aplica a todo un estudio el mismo análisis en el dispositivo que la app de iPhone: importación por lotes, una cola que analiza muchos videos, controles de calidad y conjuntos de datos desidentificados para R, Python o una hoja de cálculo.</p>
+<p>Es una herramienta de investigación, no el diario de las familias, y no se sincroniza con MoveGrow en el iPhone. Está en inglés y en chino simplificado.</p>
+<!-- MAC-AVAILABILITY: when MoveGrow Lab is on the Mac App Store, change the next paragraph. -->
+<p class="availability"><strong>Aún no está en la Mac App Store.</strong> Los equipos de investigación pueden compilarla a partir del código fuente. <a href="support.html#mac">Ayuda para MoveGrow Lab</a></p>
+</div>
+<dl class="spec">
+<div><dt>Requiere</dt><dd>macOS 14 Sonoma o posterior</dd></div>
+<div><dt>Mejor en</dt><dd>Un Mac con chip de Apple</dd></div>
+<div><dt>Idiomas</dt><dd>Inglés y chino simplificado</dd></div>
+<div><dt>Red</dt><dd>Ninguna: Lab no tiene acceso a la red</dd></div>
+</dl>
+</div>
+</section>
 
-  <section class="faq">
-    <div class="wrap">
-      <h2>Preguntas frecuentes</h2>
-      <details><summary>¿MoveGrow sube mis videos?</summary><p>No. La grabación, el seguimiento, los gráficos y las exportaciones se hacen en tu iPhone. Los videos solo salen del teléfono cuando tú los compartes o los guardas.</p></details>
-      <details><summary>¿Qué debo grabar?</summary><p>A tu bebé boca arriba sobre una manta lisa, grabado desde arriba con todo el cuerpo a la vista, con luz uniforme, de uno a tres minutos. Que no salgan otras personas. La app te guía mientras grabas.</p></details>
-      <details><summary>¿En qué iPhone funciona?</summary><p>En iPhone con iOS 17 o posterior. El análisis es más rápido en los modelos recientes. Puedes seguir usando la app mientras analiza y, en iOS 26, continúa en segundo plano.</p></details>
-      <details><summary>Mi bebé nació antes de tiempo. ¿Importa?</summary><p>Si tu bebé nació dos semanas o más antes de lo previsto, añade la fecha prevista de parto en el perfil de tu bebé. Hasta los 24 meses, los gráficos y las comprobaciones usarán la edad corregida, como recomiendan las guías pediátricas.</p></details>
-      <details><summary>¿MoveGrow es un dispositivo médico?</summary><p>No. Es un diario de video personal que describe el movimiento. No es una prueba de detección ni un diagnóstico. Consulta cualquier duda con tu pediatra.</p></details>
-      <details><summary>¿Cómo conservo mis videos al cambiar de teléfono?</summary><p>Para proteger tu privacidad, MoveGrow no incluye sus datos en las copias de seguridad automáticas. Antes de cambiar de teléfono, exporta a Fotos o Archivos los videos que quieras conservar, como originales o como MP4 con el esqueleto y los gráficos.</p></details>
-      <details><summary>¿En qué idiomas está?</summary><p>En inglés, chino simplificado y español. Puedes cambiar de idioma en cualquier momento en la Configuración de la app.</p></details>
-      <details><summary>¿Cuesta algo?</summary><p>MoveGrow es gratis y de código abierto, sin anuncios ni compras dentro de la app.</p></details>
-    </div>
-  </section>
+<section class="section page" id="open" aria-labelledby="open-title">
+<div class="open">
+<div>
+<h2 id="open-title">Código abierto, del modelo a la gráfica</h2>
+<p>MoveGrow es software libre con licencia AGPL-3.0. El modelo de postura es Ultralytics YOLO26, que funciona en tu iPhone, y las reglas detrás de las observaciones se publican como datos abiertos, así que cualquiera puede comprobar cómo se hizo una gráfica.</p>
+</div>
+<div class="actions"><a class="button button-ink" href="https://github.com/seesaw-earth/MoveGrow">Código fuente en GitHub</a><a class="button button-line" href="https://github.com/seesaw-earth/MoveGrow/blob/main/LICENSE">Licencia</a></div>
+</div>
+</section>
+
+<section class="section page" id="faq" aria-labelledby="faq-title">
+<div class="section-head"><h2 id="faq-title">Preguntas frecuentes</h2></div>
+<div class="faq">
+<details><summary>¿MoveGrow sube mis videos?</summary><div class="answer"><p>No. Los videos y todo lo que se calcula a partir de ellos se quedan en tu iPhone. Solo salen de él cuando los compartes o exportas.</p></div></details>
+<details><summary>¿Cómo debo grabar?</summary><div class="answer"><p>Acuesta a tu bebé boca arriba, con todo el cuerpo en la imagen y en el centro. Mantén el teléfono quieto o apóyalo, y evita una luz fuerte por detrás. De uno a tres minutos es suficiente.</p></div></details>
+<details><summary>¿En qué iPhone funciona?</summary><div class="answer"><p>En iPhone con iOS 17 o posterior. El análisis es más rápido en modelos recientes y, en iOS 26, puede seguir en segundo plano.</p></div></details>
+<details><summary>Mi bebé nació antes de tiempo. ¿Importa?</summary><div class="answer"><p>Para un bebé que nació dos o más semanas antes de tiempo, MoveGrow puede mostrar las tendencias por edad corregida, contada desde la fecha prevista de parto, además de por edad real.</p></div></details>
+<details><summary>¿MoveGrow es un dispositivo médico?</summary><div class="answer"><p>No. Describe y organiza el movimiento. No es una prueba de detección, un diagnóstico ni una recomendación de tratamiento.</p></div></details>
+<details><summary>¿Cómo conservo mis videos al cambiar de teléfono?</summary><div class="answer"><p>Los datos de MoveGrow quedan fuera de las copias de seguridad automáticas, así que exporta antes del cambio los videos que quieras conservar: el original o un MP4 con el esqueleto y las gráficas.</p></div></details>
+<details><summary>¿En qué idiomas está?</summary><div class="answer"><p>Inglés, chino simplificado y español. Cámbialo en <span class="ui">Configuración → Idioma</span>.</p></div></details>
+<details><summary>¿Cuesta algo?</summary><div class="answer"><p>No. MoveGrow es gratis, sin anuncios ni compras dentro de la app.</p></div></details>
+<details><summary>¿Hay una versión para Mac?</summary><div class="answer"><p>Existe <a href="#mac">MoveGrow Lab</a>, una app para Mac aparte, para equipos de investigación. No es el diario de las familias y no se sincroniza con tu iPhone.</p></div></details>
+</div>
+</section>
 </main>
 <footer class="site-footer">
-  <div class="wrap">
-    <nav aria-label="MoveGrow">
-      <a href="privacy.html">Política de privacidad</a>
-      <a href="support.html">Soporte</a>
-      <a href="https://github.com/seesaw-earth/MoveGrow">Código fuente</a>
-      <a href="https://github.com/seesaw-earth/MoveGrow/blob/main/LICENSE">Licencia (AGPL-3.0)</a>
-    </nav>
-    <p class="legal">© 2026 Ziqing Shi. Este sitio no usa cookies ni analítica.</p>
-  </div>
+<div class="page">
+<nav aria-label="Sitio"><a href="privacy.html">Política de privacidad</a><a href="support.html">Soporte</a><a href="https://github.com/seesaw-earth/MoveGrow">Código fuente</a><a href="https://github.com/seesaw-earth/MoveGrow/blob/main/LICENSE">Licencia (AGPL-3.0)</a></nav>
+<p>© 2026 Ziqing Shi. Este sitio no usa cookies ni analítica.</p>
+</div>
 </footer>
-<script src="../assets/site.js?v=20261103"></script>
-<script src="../assets/motion.js?v=20261103"></script>
-<script src="../assets/hero.js?v=20261103"></script>
 </body>
 </html>
