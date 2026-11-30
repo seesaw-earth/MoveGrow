@@ -79,15 +79,19 @@
 <section class="part" id="iphone" aria-labelledby="iphone-title">
 <div class="part-head"><span class="platform platform-iphone"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="M10.5 18.5h3"/></svg>iPhone</span><h2 id="iphone-title">iPhone 上的 MoveGrow</h2><p>MoveGrow: Baby Milestones 面向成年家长和照护者，在你的 iPhone 上分析宝宝的动作。</p></div>
 <h3>MoveGrow 保存什么，保存在哪里</h3>
-<p>不需要账户。宝宝的资料、拍摄或导入的视频、姿态关键点、动作摘要、观察和保存的里程碑，都保存在你的 iPhone 上、App 受保护的存储空间里。没有服务器接收这些内容：不会发送给开发者，也不会发送给任何人。</p>
+<p>不需要账户。宝宝的资料、拍摄或导入的视频、姿态关键点、动作摘要、观察、面部读取结果和保存的里程碑，都保存在你的 iPhone 上、App 受保护的存储空间里。没有服务器接收这些内容：不会发送给开发者，也不会发送给任何人。</p>
 <h3>相机和“照片”</h3>
 <ul>
 <li>只有在你选择拍摄时才使用相机。</li>
 <li>从图库导入视频时，MoveGrow 使用系统的“照片”选择器，复制一份私有副本用于分析，从不改动原视频。</li>
 <li><span class="ui">存储到“照片”</span>只请求“仅添加”权限：MoveGrow 可以把你导出的内容加进图库，但看不到你的图库。</li>
 </ul>
+<h3>面部</h3>
+<p>视频做完 3D 分析后，MoveGrow 还会在你的 iPhone 上用 Apple 的 Vision 框架读取其中的面部：面部轮廓，以及眼睛、嘴和眉毛的动作。3D 分析会挑出属于宝宝身体的那张脸。这些数据绝不会用于识别任何人、推测情绪，也不会用于广告或追踪。除非你在分享给 MoveGrow Lab 时选择包含，它们只留在你的 iPhone 上；它们不包含在相册副本中，视频被彻底删除时也会一并删除。</p>
+<p>要删除某段视频的面部数据，请在该视频的 3D 页使用<span class="ui">删除面部数据</span>；除非你要求，之后不会再读取这段视频的面部。<span class="ui">设置 → 存储与数据 → 删除所有视频的面部数据</span>会删除所有视频的面部数据，并关闭<span class="ui">随 3D 分析读取面部</span>。面部读取仍是实验性功能：它的测量结果尚未在婴儿面部上验证。</p>
 <h3>分享和导出</h3>
 <p>只有在你要求时，MoveGrow 才会通过 iOS 的分享菜单分享或导出。导出的视频和图片都在你的 iPhone 上生成。</p>
+<p><span class="ui">设置 → 相册副本 → 分享给 MoveGrow Lab</span>会在你从“文件”App 中选择的位置保存一个文件夹，供 Mac 上的 MoveGrow Lab 使用：每段视频的拍摄时间、姿势、标题和备注，以及分析结果。只有打开<span class="ui">包含视频</span>和<span class="ui">包含面部读取结果</span>时，视频和面部读取结果才会放进去。宝宝在其中只以你填写的编号出现。MoveGrow 不会把这个文件夹发送到任何地方。</p>
 <h3>保留和删除</h3>
 <p>MoveGrow 的数据不包含在自动备份中。删除 App 或丢失 iPhone 可能会让视频和里程碑丢失，请导出你想保留的内容。删除 App 会清除它在 iPhone 上保存的所有内容。</p>
 </section>
